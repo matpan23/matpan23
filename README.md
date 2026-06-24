@@ -48,4 +48,4 @@ I miei progetti di riferimento, focalizzati su bioinformatica, software engineer
 
 ![Le mie statistiche GitHub](https://github-readme-streak-stats.herokuapp.com?user=matpan23&theme=elegant&date_format=j%20M%5B%20Y%5D&mode=weekly)
 
-![I miei linguaggi più usati](https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=matpan23&layout=compact&theme=elegant&hide=Jupyter%20Notebook)
+![I miei linguaggi più usati](https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=matpan23&layout=compact&theme=algolia&hide=Jupyter%20Notebook)
