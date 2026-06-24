@@ -35,7 +35,7 @@ Sono un **Laureando Magistrale in Informatica Curriculum Cybersecurity** presso 
 
 I miei progetti di riferimento, focalizzati su bioinformatica, software engineering, data analysis e applicazioni graph-based:
 
-* **[Comparative Analysis of Genome Assembly Tools](https://github.com/matpan23/StriDe)**: Progetto universitario di Bioinformatica basato sul confronto tra Minia e StriDe, due strumenti di genome assembly. Studio dei metodi de Bruijn Graph e String Graph, applicazione su dataset genomici reali e valutazione dei risultati tramite QUAST in termini di accuratezza, contiguità e copertura.
+* **[Comparative Analysis of Genome Assembly Tools](https://github.com/matpan23/Analisi-e-Sperimentazione-di-String-e-De-Bruijn-graphs-per-Genome-Assembly)**: Progetto universitario di Bioinformatica basato sul confronto tra Minia e StriDe, due strumenti di genome assembly. Studio dei metodi de Bruijn Graph e String Graph, applicazione su dataset genomici reali e valutazione dei risultati tramite QUAST in termini di accuratezza, contiguità e copertura.
 
 * **[ReStart](https://github.com/matpan23/ReStart)**: Progetto universitario di Software Engineering per lo sviluppo di un'applicazione mobile/web. Realizzato in team utilizzando Flutter, Dart, PostgreSQL, Python e Flask, con attività di documentazione, progettazione dell'architettura software, analisi dei requisiti e implementazione.
 
