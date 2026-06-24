@@ -46,6 +46,6 @@ I miei progetti di riferimento, focalizzati su bioinformatica, software engineer
 
 ## 📊 GitHub Stats
 
-![Le mie statistiche GitHub]([![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=matpan23&theme=elegant&date_format=j%20M%5B%20Y%5D&mode=weekly)](https://git.io/streak-stats))
+![Le mie statistiche GitHub](https://github-readme-streak-stats.herokuapp.com?user=matpan23&theme=elegant&date_format=j%20M%5B%20Y%5D&mode=weekly)
 
 ![I miei linguaggi più usati](https://github-readme-stats-two-nu.vercel.app/api/top-langs/?username=matpan23&layout=compact&theme=elegant&hide=Jupyter%20Notebook)
